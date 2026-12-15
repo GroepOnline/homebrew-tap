@@ -1,8 +1,8 @@
 class Opencodex < Formula
   desc "GroepOnline OpenCodex — universal provider proxy for Codex and Claude Code"
   homepage "https://github.com/GroepOnline/opencodex"
-  url "https://registry.npmjs.org/@groeponline/opencodex/-/opencodex-1.5.27.tgz"
-  sha256 "d01e5402ed96fec728fdede98078cda5748264f65427bc810d788b5468bcd8bc"
+  url "https://registry.npmjs.org/@groeponline/opencodex/-/opencodex-1.5.28.tgz"
+  sha256 "310fe35909fa4c0252a691ea8e944be18da057cf950f3f3f1be2005a9ca8da2e"
   license "MIT"
 
   depends_on "node"
